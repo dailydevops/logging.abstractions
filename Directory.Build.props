@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
-    <ProjectTargetFrameworks>netstandard2.0;net8.0;net9.0;net10.0</ProjectTargetFrameworks>
-    <TestTargetFrameworks>net6.0;net8.0;net9.0;net10.0</TestTargetFrameworks>
+    <ProjectTargetFrameworks>netstandard2.0;net10.0;net11.0</ProjectTargetFrameworks>
+    <TestTargetFrameworks>net10.0;net11.0</TestTargetFrameworks>
     <CopyrightYearStart>2024</CopyrightYearStart>
     <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
     <CheckEolTargetFramework>false</CheckEolTargetFramework>
