@@ -10,4 +10,7 @@
     <!-- Workaround, until https://github.com/GitTools/GitVersion/pull/4206 is released -->
     <GitVersionTargetFramework>net10.0</GitVersionTargetFramework>
   </PropertyGroup>
+  <PropertyGroup>
+    <DisableRecommendedPackage>Meziantou.Analyzer</DisableRecommendedPackage>
+  </PropertyGroup>
 </Project>
